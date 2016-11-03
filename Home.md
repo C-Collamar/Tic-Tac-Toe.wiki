@@ -4,6 +4,9 @@ Aside from being a hobby, I'm doing this project as my introductory experience t
 
 References:
 [Minimax - Wikipedia](https://en.wikipedia.org/wiki/Minimax)
+
 [Minimax Search - WikiBooks](https://en.wikibooks.org/wiki/Artificial_Intelligence/Search/Adversarial_search/Minimax_Search)
+
 [minnimax algorithm - Youtube](https://www.youtube.com/watch?v=6ELUvkSkCts)
+
 [Tic Tac Toe: Understanding The Minimax Algorithm](http://neverstopbuilding.com/minimax)
